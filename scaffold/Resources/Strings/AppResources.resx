@@ -1,0 +1,384 @@
+<?xml version="1.0" encoding="utf-8"?>
+<root>
+  <resheader name="resmimetype">
+    <value>text/microsoft-resx</value>
+  </resheader>
+  <resheader name="version">
+    <value>2.0</value>
+  </resheader>
+  <resheader name="reader">
+    <value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <resheader name="writer">
+    <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <data name="TabHome" xml:space="preserve">
+    <value>Головна</value>
+  </data>
+  <data name="TabStats" xml:space="preserve">
+    <value>Статистика</value>
+  </data>
+  <data name="TabBudgets" xml:space="preserve">
+    <value>Бюджети</value>
+  </data>
+  <data name="TabSettings" xml:space="preserve">
+    <value>Налаштування</value>
+  </data>
+  <data name="Delete" xml:space="preserve">
+    <value>Видалити</value>
+  </data>
+  <data name="Cancel" xml:space="preserve">
+    <value>Скасувати</value>
+  </data>
+  <data name="Save" xml:space="preserve">
+    <value>Зберегти</value>
+  </data>
+  <data name="Ok" xml:space="preserve">
+    <value>OK</value>
+  </data>
+  <data name="Error" xml:space="preserve">
+    <value>Помилка</value>
+  </data>
+  <data name="Total" xml:space="preserve">
+    <value>Разом</value>
+  </data>
+  <data name="Income" xml:space="preserve">
+    <value>Доходи</value>
+  </data>
+  <data name="Expenses" xml:space="preserve">
+    <value>Витрати</value>
+  </data>
+  <data name="TypeExpense" xml:space="preserve">
+    <value>Витрата</value>
+  </data>
+  <data name="TypeIncome" xml:space="preserve">
+    <value>Дохід</value>
+  </data>
+  <data name="Type" xml:space="preserve">
+    <value>Тип</value>
+  </data>
+  <data name="Amount" xml:space="preserve">
+    <value>Сума</value>
+  </data>
+  <data name="Category" xml:space="preserve">
+    <value>Категорія</value>
+  </data>
+  <data name="Account" xml:space="preserve">
+    <value>Рахунок</value>
+  </data>
+  <data name="Date" xml:space="preserve">
+    <value>Дата</value>
+  </data>
+  <data name="Note" xml:space="preserve">
+    <value>Нотатка</value>
+  </data>
+  <data name="Name" xml:space="preserve">
+    <value>Назва</value>
+  </data>
+  <data name="TotalBalance" xml:space="preserve">
+    <value>Загальний баланс</value>
+  </data>
+  <data name="DeleteTransactionTitle" xml:space="preserve">
+    <value>Видалити операцію?</value>
+  </data>
+  <data name="NewTransaction" xml:space="preserve">
+    <value>Нова операція</value>
+  </data>
+  <data name="EditTransaction" xml:space="preserve">
+    <value>Редагування</value>
+  </data>
+  <data name="Optional" xml:space="preserve">
+    <value>Необов'язково</value>
+  </data>
+  <data name="ChooseCategory" xml:space="preserve">
+    <value>Оберіть категорію</value>
+  </data>
+  <data name="ChooseAccount" xml:space="preserve">
+    <value>Оберіть рахунок</value>
+  </data>
+  <data name="ErrAmount" xml:space="preserve">
+    <value>Введіть коректну суму більше нуля.</value>
+  </data>
+  <data name="ErrCategoryAccount" xml:space="preserve">
+    <value>Оберіть категорію та рахунок.</value>
+  </data>
+  <data name="BudgetExceededTitle" xml:space="preserve">
+    <value>Бюджет перевищено</value>
+  </data>
+  <data name="BudgetExceededMsg" xml:space="preserve">
+    <value>Категорія «{0}»: витрачено {1:N0} при ліміті {2:N0}.</value>
+  </data>
+  <data name="BudgetWarningTitle" xml:space="preserve">
+    <value>Бюджет майже вичерпано</value>
+  </data>
+  <data name="BudgetWarningMsg" xml:space="preserve">
+    <value>Категорія «{0}»: використано {1:P0} ліміту ({2:N0} з {3:N0}).</value>
+  </data>
+  <data name="NoData" xml:space="preserve">
+    <value>Даних за цей місяць немає</value>
+  </data>
+  <data name="ByCategory" xml:space="preserve">
+    <value>За категоріями</value>
+  </data>
+  <data name="Last6" xml:space="preserve">
+    <value>Динаміка за 6 місяців</value>
+  </data>
+  <data name="DailyOverview" xml:space="preserve">
+    <value>Огляд за днями</value>
+  </data>
+  <data name="BudgetsHint" xml:space="preserve">
+    <value>Торкніться категорії, щоб задати місячний ліміт</value>
+  </data>
+  <data name="SetLimitTitle" xml:space="preserve">
+    <value>Місячний ліміт</value>
+  </data>
+  <data name="SetLimitMsg" xml:space="preserve">
+    <value>Категорія «{0}». Ліміт у {1}. Залиште порожнім, щоб прибрати ліміт.</value>
+  </data>
+  <data name="NoLimit" xml:space="preserve">
+    <value>Ліміт не задано</value>
+  </data>
+  <data name="Appearance" xml:space="preserve">
+    <value>Вигляд</value>
+  </data>
+  <data name="ThemeLabel" xml:space="preserve">
+    <value>Тема</value>
+  </data>
+  <data name="ThemeSystem" xml:space="preserve">
+    <value>Системна</value>
+  </data>
+  <data name="ThemeLight" xml:space="preserve">
+    <value>Світла</value>
+  </data>
+  <data name="ThemeDark" xml:space="preserve">
+    <value>Темна</value>
+  </data>
+  <data name="LanguageLabel" xml:space="preserve">
+    <value>Мова</value>
+  </data>
+  <data name="Data" xml:space="preserve">
+    <value>Дані</value>
+  </data>
+  <data name="ManageCategories" xml:space="preserve">
+    <value>Категорії</value>
+  </data>
+  <data name="ManageAccounts" xml:space="preserve">
+    <value>Рахунки</value>
+  </data>
+  <data name="ExportCsv" xml:space="preserve">
+    <value>Експорт у CSV</value>
+  </data>
+  <data name="ExportTitle" xml:space="preserve">
+    <value>Експорт операцій</value>
+  </data>
+  <data name="ExportFailed" xml:space="preserve">
+    <value>Не вдалося експортувати: {0}</value>
+  </data>
+  <data name="NewCategory" xml:space="preserve">
+    <value>Нова категорія</value>
+  </data>
+  <data name="EditCategory" xml:space="preserve">
+    <value>Редагування категорії</value>
+  </data>
+  <data name="Icon" xml:space="preserve">
+    <value>Іконка</value>
+  </data>
+  <data name="Color" xml:space="preserve">
+    <value>Колір</value>
+  </data>
+  <data name="ErrName" xml:space="preserve">
+    <value>Введіть назву.</value>
+  </data>
+  <data name="CategoryInUse" xml:space="preserve">
+    <value>Категорію використовують операції — її не можна видалити.</value>
+  </data>
+  <data name="DeleteCategoryTitle" xml:space="preserve">
+    <value>Видалити категорію?</value>
+  </data>
+  <data name="NewAccount" xml:space="preserve">
+    <value>Новий рахунок</value>
+  </data>
+  <data name="EditAccount" xml:space="preserve">
+    <value>Редагування рахунку</value>
+  </data>
+  <data name="InitialBalance" xml:space="preserve">
+    <value>Початковий залишок</value>
+  </data>
+  <data name="Currency" xml:space="preserve">
+    <value>Валюта</value>
+  </data>
+  <data name="ErrBalance" xml:space="preserve">
+    <value>Введіть коректний залишок.</value>
+  </data>
+  <data name="AccountInUse" xml:space="preserve">
+    <value>За рахунком є операції — його не можна видалити.</value>
+  </data>
+  <data name="LastAccount" xml:space="preserve">
+    <value>Має залишитися хоча б один рахунок.</value>
+  </data>
+  <data name="DeleteAccountTitle" xml:space="preserve">
+    <value>Видалити рахунок?</value>
+  </data>
+  <data name="EmptyTransactionsTitle" xml:space="preserve">
+    <value>Тут поки порожньо</value>
+  </data>
+  <data name="EmptyTransactionsHint" xml:space="preserve">
+    <value>Додайте першу витрату чи дохід — і вони зʼявляться в цьому списку.</value>
+  </data>
+  <data name="EmptyAddFirst" xml:space="preserve">
+    <value>Додати операцію</value>
+  </data>
+  <data name="EmptyNoResultsTitle" xml:space="preserve">
+    <value>Нічого не знайдено</value>
+  </data>
+  <data name="EmptyNoResultsHint" xml:space="preserve">
+    <value>Спробуйте змінити пошуковий запит або фільтри.</value>
+  </data>
+  <data name="EmptyStatsHint" xml:space="preserve">
+    <value>Додайте витрати чи доходи за цей місяць — і тут зʼявиться розбивка за категоріями.</value>
+  </data>
+  <data name="EmptyBudgetsTitle" xml:space="preserve">
+    <value>Немає категорій витрат</value>
+  </data>
+  <data name="EmptyBudgetsHint" xml:space="preserve">
+    <value>Створіть категорії витрат у Налаштуваннях, щоб задати для них ліміти.</value>
+  </data>
+  <data name="EmptyCategoriesTitle" xml:space="preserve">
+    <value>Категорій поки немає</value>
+  </data>
+  <data name="EmptyCategoriesHint" xml:space="preserve">
+    <value>Натисніть «＋», щоб створити першу.</value>
+  </data>
+  <data name="CurrencyLocked" xml:space="preserve">
+    <value>Валюту не можна змінити, поки за рахунком є операції.</value>
+  </data>
+  <data name="SearchPlaceholder" xml:space="preserve">
+    <value>Пошук за нотаткою, категорією, рахунком</value>
+  </data>
+  <data name="Filters" xml:space="preserve">
+    <value>Фільтри</value>
+  </data>
+  <data name="AllCategories" xml:space="preserve">
+    <value>Усі категорії</value>
+  </data>
+  <data name="AllAccounts" xml:space="preserve">
+    <value>Усі рахунки</value>
+  </data>
+  <data name="AmountFrom" xml:space="preserve">
+    <value>Сума від</value>
+  </data>
+  <data name="AmountTo" xml:space="preserve">
+    <value>до</value>
+  </data>
+  <data name="AllTime" xml:space="preserve">
+    <value>За весь час</value>
+  </data>
+  <data name="ResetFilters" xml:space="preserve">
+    <value>Скинути фільтри</value>
+  </data>
+  <data name="FoundCount" xml:space="preserve">
+    <value>Знайдено: {0}</value>
+  </data>
+  <data name="TypeTransfer" xml:space="preserve">
+    <value>Переказ</value>
+  </data>
+  <data name="NewTransfer" xml:space="preserve">
+    <value>Новий переказ</value>
+  </data>
+  <data name="EditTransfer" xml:space="preserve">
+    <value>Редагування переказу</value>
+  </data>
+  <data name="FromAccount" xml:space="preserve">
+    <value>З рахунку</value>
+  </data>
+  <data name="ToAccount" xml:space="preserve">
+    <value>На рахунок</value>
+  </data>
+  <data name="AmountSent" xml:space="preserve">
+    <value>Сума списання</value>
+  </data>
+  <data name="AmountReceived" xml:space="preserve">
+    <value>Сума зарахування</value>
+  </data>
+  <data name="ErrTransferAccounts" xml:space="preserve">
+    <value>Оберіть два різні рахунки.</value>
+  </data>
+  <data name="NeedTwoAccounts" xml:space="preserve">
+    <value>Для переказу потрібно щонайменше два рахунки.</value>
+  </data>
+  <data name="DeleteTransferTitle" xml:space="preserve">
+    <value>Видалити переказ?</value>
+  </data>
+  <data name="ManageCurrencies" xml:space="preserve">
+    <value>Валюти й курси</value>
+  </data>
+  <data name="BaseCurrency" xml:space="preserve">
+    <value>Основна валюта</value>
+  </data>
+  <data name="BaseBadge" xml:space="preserve">
+    <value>основна</value>
+  </data>
+  <data name="NoRate" xml:space="preserve">
+    <value>Курс не задано — вважається 1</value>
+  </data>
+  <data name="ChooseBaseCurrency" xml:space="preserve">
+    <value>Оберіть основну валюту</value>
+  </data>
+  <data name="OtherCurrency" xml:space="preserve">
+    <value>Інша…</value>
+  </data>
+  <data name="EnterCurrencyCode" xml:space="preserve">
+    <value>Код валюти (наприклад, USD)</value>
+  </data>
+  <data name="RateTitle" xml:space="preserve">
+    <value>Курс {0}</value>
+  </data>
+  <data name="RateMsg" xml:space="preserve">
+    <value>1 {0} = ? {1}</value>
+  </data>
+  <data name="RatesReset" xml:space="preserve">
+    <value>Курси скинуто: для нової основної валюти не було курсу. Задайте їх знову.</value>
+  </data>
+  <data name="FetchRates" xml:space="preserve">
+    <value>Оновити курси з НБУ</value>
+  </data>
+  <data name="RatesUpdated" xml:space="preserve">
+    <value>Оновлено курсів: {0}</value>
+  </data>
+  <data name="RatesFetchFailed" xml:space="preserve">
+    <value>Не вдалося завантажити курси: {0}</value>
+  </data>
+  <data name="RatesHint" xml:space="preserve">
+    <value>Суми в інших валютах перераховуються в основну за цими курсами. Торкніться валюти, щоб змінити курс.</value>
+  </data>
+  <data name="Security" xml:space="preserve">
+    <value>Безпека</value>
+  </data>
+  <data name="PinEnable" xml:space="preserve">
+    <value>Увімкнути PIN-код</value>
+  </data>
+  <data name="PinChange" xml:space="preserve">
+    <value>Змінити PIN-код</value>
+  </data>
+  <data name="PinDisable" xml:space="preserve">
+    <value>Вимкнути PIN-код</value>
+  </data>
+  <data name="PinEnter" xml:space="preserve">
+    <value>Введіть PIN-код</value>
+  </data>
+  <data name="PinNew" xml:space="preserve">
+    <value>Придумайте PIN-код (4 цифри)</value>
+  </data>
+  <data name="PinConfirm" xml:space="preserve">
+    <value>Повторіть PIN-код</value>
+  </data>
+  <data name="PinWrong" xml:space="preserve">
+    <value>Невірний PIN-код</value>
+  </data>
+  <data name="PinMismatch" xml:space="preserve">
+    <value>PIN-коди не збігаються</value>
+  </data>
+  <data name="PinLocked" xml:space="preserve">
+    <value>Забагато спроб. Спробуйте через {0} с</value>
+  </data>
+</root>

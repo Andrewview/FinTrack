@@ -1,0 +1,60 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<ContentPage xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
+             xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+             xmlns:beh="clr-namespace:FinTrack.Behaviors"
+             xmlns:controls="clr-namespace:FinTrack.Views.Controls"
+             xmlns:loc="clr-namespace:FinTrack.Localization"
+             xmlns:helpers="clr-namespace:FinTrack.Helpers"
+             xmlns:vm="clr-namespace:FinTrack.ViewModels"
+             xmlns:models="clr-namespace:FinTrack.Models"
+             x:Class="FinTrack.Views.BudgetsPage"
+             x:DataType="vm:BudgetsViewModel"
+             Title="{loc:Translate TabBudgets}">
+
+    <Grid RowDefinitions="Auto,*" Padding="16" RowSpacing="8">
+
+        <VerticalStackLayout Grid.Row="0" Spacing="2">
+            <Label Text="{Binding MonthTitle}" FontSize="20" FontAttributes="Bold" />
+            <Label Text="{loc:Translate BudgetsHint}" FontSize="12" TextColor="Gray" />
+        </VerticalStackLayout>
+
+        <CollectionView Grid.Row="1" ItemsSource="{Binding Items}" SelectionMode="None">
+            <CollectionView.EmptyView>
+                <controls:EmptyStateView Icon="{x:Static helpers:Icons.Target}" Title="{loc:Translate EmptyBudgetsTitle}"
+                                         Message="{loc:Translate EmptyBudgetsHint}" />
+            </CollectionView.EmptyView>
+            <CollectionView.ItemTemplate>
+                <DataTemplate x:DataType="models:BudgetStatus">
+                    <Grid ColumnDefinitions="Auto,*,Auto" RowDefinitions="Auto,Auto"
+                          ColumnSpacing="12" RowSpacing="6" Padding="4,12">
+                        <Grid.Behaviors>
+                            <beh:FadeInBehavior />
+                        </Grid.Behaviors>
+                        <Grid.GestureRecognizers>
+                            <TapGestureRecognizer
+                                Command="{Binding Source={RelativeSource AncestorType={x:Type vm:BudgetsViewModel}}, Path=SetLimitCommand}"
+                                CommandParameter="{Binding .}" />
+                        </Grid.GestureRecognizers>
+
+                        <Label Grid.Row="0" Grid.Column="0" Grid.RowSpan="2"
+                               Text="{Binding Icon}" FontSize="28" VerticalOptions="Center" />
+
+                        <Label Grid.Row="0" Grid.Column="1" Text="{Binding Name}"
+                               FontSize="16" FontAttributes="Bold" VerticalOptions="Center" />
+
+                        <Label Grid.Row="0" Grid.Column="2" Text="{Binding Summary}"
+                               FontSize="14" VerticalOptions="Center" />
+
+                        <ProgressBar Grid.Row="1" Grid.Column="1" Grid.ColumnSpan="2"
+                                     Progress="{Binding Progress}" ProgressColor="{Binding BarColor}"
+                                     IsVisible="{Binding HasLimit}" />
+
+                        <Label Grid.Row="1" Grid.Column="1" Grid.ColumnSpan="2"
+                               Text="{loc:Translate NoLimit}" FontSize="12" TextColor="Gray"
+                               IsVisible="{Binding NoLimit}" />
+                    </Grid>
+                </DataTemplate>
+            </CollectionView.ItemTemplate>
+        </CollectionView>
+    </Grid>
+</ContentPage>

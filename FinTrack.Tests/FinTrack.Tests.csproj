@@ -1,0 +1,47 @@
+<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+    <TargetFramework>net10.0</TargetFramework>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <Nullable>enable</Nullable>
+    <IsPackable>false</IsPackable>
+    <IsTestProject>true</IsTestProject>
+    <RootNamespace>FinTrack.Tests</RootNamespace>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <PackageReference Include="Microsoft.NET.Test.Sdk" Version="17.14.*" />
+    <PackageReference Include="xunit" Version="2.9.*" />
+    <PackageReference Include="xunit.runner.visualstudio" Version="3.1.*" />
+    <PackageReference Include="sqlite-net-pcl" Version="1.9.*" />
+    <!-- Потрібен лише для типу Color, який використовують деякі моделі. -->
+    <PackageReference Include="Microsoft.Maui.Graphics" Version="10.0.*" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <Using Include="Xunit" />
+  </ItemGroup>
+
+  <!--
+    Тести підключають код застосунку як вихідні файли, а не як посилання на проєкт:
+    MAUI-проєкт збирається під Android/Windows і не підходить для звичайного тестового проєкту.
+    Підключаємо лише код без залежності від інтерфейсу (моделі, база, сервіси).
+    Припущення: папка FinTrack.Tests лежить поруч із папкою FinTrack (проєктом застосунку).
+  -->
+  <ItemGroup>
+    <Compile Include="..\FinTrack\Models\**\*.cs" LinkBase="App\Models" />
+    <Compile Include="..\FinTrack\Data\DatabaseService.cs" LinkBase="App\Data" />
+    <Compile Include="..\FinTrack\Helpers\AmountParser.cs" LinkBase="App\Helpers" />
+    <Compile Include="..\FinTrack\Services\ITransactionService.cs" LinkBase="App\Services" />
+    <Compile Include="..\FinTrack\Services\TransactionService.cs" LinkBase="App\Services" />
+    <Compile Include="..\FinTrack\Services\CategoryService.cs" LinkBase="App\Services" />
+    <Compile Include="..\FinTrack\Services\AccountService.cs" LinkBase="App\Services" />
+    <Compile Include="..\FinTrack\Services\StatisticsService.cs" LinkBase="App\Services" />
+    <Compile Include="..\FinTrack\Services\BudgetService.cs" LinkBase="App\Services" />
+    <Compile Include="..\FinTrack\Services\CurrencyService.cs" LinkBase="App\Services" />
+    <Compile Include="..\FinTrack\Services\TransferService.cs" LinkBase="App\Services" />
+    <Compile Include="..\FinTrack\Services\NbuRateProvider.cs" LinkBase="App\Services" />
+    <Compile Include="..\FinTrack\Security\*.cs" LinkBase="App\Security" />
+  </ItemGroup>
+
+</Project>

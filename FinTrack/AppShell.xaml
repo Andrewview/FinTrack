@@ -1,0 +1,50 @@
+<?xml version="1.0" encoding="UTF-8" ?>
+<Shell
+    x:Class="FinTrack.AppShell"
+    xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
+    xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+    xmlns:loc="clr-namespace:FinTrack.Localization"
+    xmlns:helpers="clr-namespace:FinTrack.Helpers"
+    xmlns:views="clr-namespace:FinTrack.Views"
+    Shell.FlyoutBehavior="Disabled"
+    Shell.TabBarForegroundColor="{AppThemeBinding Light=#512BD4, Dark=#B39DFF}"
+    Shell.TabBarTitleColor="{AppThemeBinding Light=#512BD4, Dark=#B39DFF}"
+    Shell.TabBarUnselectedColor="{AppThemeBinding Light=#5B5675, Dark=#C9C4E0}"
+    Title="FinTrack">
+
+    <TabBar>
+        <ShellContent
+            Title="{loc:Translate TabHome}"
+            ContentTemplate="{DataTemplate views:MainPage}"
+            Route="MainPage">
+            <ShellContent.Icon>
+                <FontImageSource FontFamily="MaterialIcons" Glyph="{x:Static helpers:Icons.Home}" Size="24" Color="{AppThemeBinding Light=#5B5675, Dark=#C9C4E0}" />
+            </ShellContent.Icon>
+        </ShellContent>
+        <ShellContent
+            Title="{loc:Translate TabStats}"
+            ContentTemplate="{DataTemplate views:StatsPage}"
+            Route="StatsPage">
+            <ShellContent.Icon>
+                <FontImageSource FontFamily="MaterialIcons" Glyph="{x:Static helpers:Icons.PieChart}" Size="24" Color="{AppThemeBinding Light=#5B5675, Dark=#C9C4E0}" />
+            </ShellContent.Icon>
+        </ShellContent>
+        <ShellContent
+            Title="{loc:Translate TabBudgets}"
+            ContentTemplate="{DataTemplate views:BudgetsPage}"
+            Route="BudgetsPage">
+            <ShellContent.Icon>
+                <FontImageSource FontFamily="MaterialIcons" Glyph="{x:Static helpers:Icons.Target}" Size="24" Color="{AppThemeBinding Light=#5B5675, Dark=#C9C4E0}" />
+            </ShellContent.Icon>
+        </ShellContent>
+        <ShellContent
+            Title="{loc:Translate TabSettings}"
+            ContentTemplate="{DataTemplate views:SettingsPage}"
+            Route="SettingsPage">
+            <ShellContent.Icon>
+                <FontImageSource FontFamily="MaterialIcons" Glyph="{x:Static helpers:Icons.Settings}" Size="24" Color="{AppThemeBinding Light=#5B5675, Dark=#C9C4E0}" />
+            </ShellContent.Icon>
+        </ShellContent>
+    </TabBar>
+
+</Shell>

@@ -1,0 +1,20 @@
+using FinTrack.ViewModels;
+
+namespace FinTrack.Views;
+
+public partial class TransferPage : ContentPage
+{
+    private readonly TransferViewModel _viewModel;
+
+    public TransferPage(TransferViewModel viewModel)
+    {
+        InitializeComponent();
+        BindingContext = _viewModel = viewModel;
+    }
+
+    protected override async void OnAppearing()
+    {
+        base.OnAppearing();
+        await _viewModel.InitCommand.ExecuteAsync(null);
+    }
+}

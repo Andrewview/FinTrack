@@ -1,0 +1,89 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<ContentPage xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
+             xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+             xmlns:vm="clr-namespace:FinTrack.ViewModels"
+             xmlns:beh="clr-namespace:FinTrack.Behaviors"
+             xmlns:controls="clr-namespace:FinTrack.Views.Controls"
+             xmlns:loc="clr-namespace:FinTrack.Localization"
+             xmlns:helpers="clr-namespace:FinTrack.Helpers"
+             x:Class="FinTrack.Views.SettingsPage"
+             x:DataType="vm:SettingsViewModel"
+             Title="{loc:Translate TabSettings}">
+
+    <ScrollView>
+        <VerticalStackLayout Padding="20" Spacing="12">
+
+            <Label Text="{loc:Translate Appearance}" FontSize="18" FontAttributes="Bold" />
+
+            <Label Text="{loc:Translate ThemeLabel}" TextColor="Gray" />
+            <VerticalStackLayout RadioButtonGroup.GroupName="theme"
+                                 RadioButtonGroup.SelectedValue="{Binding Theme}">
+                <RadioButton Content="{loc:Translate ThemeSystem}" Value="system" />
+                <RadioButton Content="{loc:Translate ThemeLight}" Value="light" />
+                <RadioButton Content="{loc:Translate ThemeDark}" Value="dark" />
+            </VerticalStackLayout>
+
+            <Label Text="{loc:Translate LanguageLabel}" TextColor="Gray" Margin="0,8,0,0" />
+            <VerticalStackLayout RadioButtonGroup.GroupName="language"
+                                 RadioButtonGroup.SelectedValue="{Binding Language}">
+                <RadioButton Content="Українська" Value="uk" />
+                <RadioButton Content="English" Value="en" />
+            </VerticalStackLayout>
+
+            <Label Text="{loc:Translate Security}" FontSize="18" FontAttributes="Bold" Margin="0,16,0,0" />
+
+            <Button Text="{loc:Translate PinEnable}" Command="{Binding EnablePinCommand}"
+                    IsVisible="{Binding IsPinDisabled}" BackgroundColor="#512BD4" TextColor="White"
+                    ContentLayout="Left,10">
+                <Button.ImageSource>
+                    <FontImageSource FontFamily="MaterialIcons" Glyph="{x:Static helpers:Icons.Lock}" Size="20" Color="White" />
+                </Button.ImageSource>
+            </Button>
+            <Button Text="{loc:Translate PinChange}" Command="{Binding ChangePinCommand}"
+                    IsVisible="{Binding IsPinEnabled}" BackgroundColor="#512BD4" TextColor="White"
+                    ContentLayout="Left,10">
+                <Button.ImageSource>
+                    <FontImageSource FontFamily="MaterialIcons" Glyph="{x:Static helpers:Icons.Key}" Size="20" Color="White" />
+                </Button.ImageSource>
+            </Button>
+            <Button Text="{loc:Translate PinDisable}" Command="{Binding DisablePinCommand}"
+                    IsVisible="{Binding IsPinEnabled}" BackgroundColor="#C62828" TextColor="White"
+                    ContentLayout="Left,10">
+                <Button.ImageSource>
+                    <FontImageSource FontFamily="MaterialIcons" Glyph="{x:Static helpers:Icons.LockOpen}" Size="20" Color="White" />
+                </Button.ImageSource>
+            </Button>
+
+            <Label Text="{loc:Translate Data}" FontSize="18" FontAttributes="Bold" Margin="0,16,0,0" />
+
+            <Button Text="{loc:Translate ManageCategories}" Command="{Binding OpenCategoriesCommand}"
+                    BackgroundColor="#512BD4" TextColor="White"
+                    ContentLayout="Left,10">
+                <Button.ImageSource>
+                    <FontImageSource FontFamily="MaterialIcons" Glyph="{x:Static helpers:Icons.Label}" Size="20" Color="White" />
+                </Button.ImageSource>
+            </Button>
+            <Button Text="{loc:Translate ManageAccounts}" Command="{Binding OpenAccountsCommand}"
+                    BackgroundColor="#512BD4" TextColor="White"
+                    ContentLayout="Left,10">
+                <Button.ImageSource>
+                    <FontImageSource FontFamily="MaterialIcons" Glyph="{x:Static helpers:Icons.CreditCard}" Size="20" Color="White" />
+                </Button.ImageSource>
+            </Button>
+            <Button Text="{loc:Translate ManageCurrencies}" Command="{Binding OpenCurrenciesCommand}"
+                    BackgroundColor="#512BD4" TextColor="White"
+                    ContentLayout="Left,10">
+                <Button.ImageSource>
+                    <FontImageSource FontFamily="MaterialIcons" Glyph="{x:Static helpers:Icons.Exchange}" Size="20" Color="White" />
+                </Button.ImageSource>
+            </Button>
+            <Button Text="{loc:Translate ExportCsv}" Command="{Binding ExportCommand}"
+                    BackgroundColor="#2E7D32" TextColor="White"
+                    ContentLayout="Left,10">
+                <Button.ImageSource>
+                    <FontImageSource FontFamily="MaterialIcons" Glyph="{x:Static helpers:Icons.Export}" Size="20" Color="White" />
+                </Button.ImageSource>
+            </Button>
+        </VerticalStackLayout>
+    </ScrollView>
+</ContentPage>

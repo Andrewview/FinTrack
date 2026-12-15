@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<ContentView xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
+             xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+             x:Class="FinTrack.Views.Controls.EmptyStateView">
+
+    <!-- ScrollView: на низьких екранах (телефон) вміст прокручується, а не обрізається -->
+    <ScrollView VerticalScrollBarVisibility="Never">
+    <VerticalStackLayout x:Name="Panel" Spacing="6" Padding="16"
+                         HorizontalOptions="Center" VerticalOptions="Center">
+
+        <!-- Іконка на «плитці», щоб порожній екран не виглядав голим -->
+        <Border x:Name="IconTile" WidthRequest="80" HeightRequest="80" StrokeThickness="0"
+                HorizontalOptions="Center"
+                BackgroundColor="{AppThemeBinding Light=#EEE8FF, Dark=#2A2640}">
+            <Border.StrokeShape>
+                <RoundRectangle CornerRadius="40" />
+            </Border.StrokeShape>
+            <Label x:Name="IconLabel" FontFamily="MaterialIcons" FontSize="38" TextColor="#8B6CF0"
+                   HorizontalOptions="Center" VerticalOptions="Center" />
+        </Border>
+
+        <Label x:Name="TitleLabel" FontSize="18" FontAttributes="Bold"
+               HorizontalTextAlignment="Center" Margin="0,8,0,0" />
+        <Label x:Name="MessageLabel" FontSize="14" TextColor="Gray"
+               HorizontalTextAlignment="Center" MaximumWidthRequest="300" />
+
+        <Button x:Name="ActionButton" IsVisible="False" Margin="0,12,0,0"
+                HorizontalOptions="Center" Padding="24,0"
+                BackgroundColor="#512BD4" TextColor="White" />
+    </VerticalStackLayout>
+    </ScrollView>
+</ContentView>

@@ -1,0 +1,4 @@
+<Solution>
+  <Project Path="FinTrack.Tests/FinTrack.Tests.csproj" />
+  <Project Path="FinTrack/FinTrack.csproj" />
+</Solution>

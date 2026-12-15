@@ -1,0 +1,51 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<ContentPage xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
+             xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+             xmlns:loc="clr-namespace:FinTrack.Localization"
+             xmlns:helpers="clr-namespace:FinTrack.Helpers"
+             xmlns:vm="clr-namespace:FinTrack.ViewModels"
+             x:Class="FinTrack.Views.PinPage"
+             x:DataType="vm:PinViewModel"
+             BackgroundColor="{AppThemeBinding Light=White, Dark=#121212}"
+             Shell.NavBarIsVisible="False">
+
+    <Grid RowDefinitions="Auto,Auto,Auto,*,Auto" Padding="24" RowSpacing="16"
+          MaximumWidthRequest="360" VerticalOptions="Center" HorizontalOptions="Center">
+
+        <Label Grid.Row="0" Text="{x:Static helpers:Icons.Lock}" FontFamily="MaterialIcons" FontSize="56" TextColor="#8B6CF0" HorizontalOptions="Center" />
+
+        <Label Grid.Row="1" Text="{Binding Prompt}" FontSize="18" FontAttributes="Bold"
+               HorizontalTextAlignment="Center" />
+
+        <VerticalStackLayout Grid.Row="2" Spacing="6">
+            <HorizontalStackLayout HorizontalOptions="Center" Spacing="18" BindableLayout.ItemsSource="{Binding Dots}">
+                <BindableLayout.ItemTemplate>
+                    <DataTemplate x:DataType="x:String">
+                        <Label Text="{Binding .}" FontSize="32" />
+                    </DataTemplate>
+                </BindableLayout.ItemTemplate>
+            </HorizontalStackLayout>
+            <Label Text="{Binding Error}" TextColor="#C62828" HorizontalTextAlignment="Center"
+                   MinimumHeightRequest="20" />
+        </VerticalStackLayout>
+
+        <Grid Grid.Row="3" RowDefinitions="*,*,*,*" ColumnDefinitions="*,*,*" RowSpacing="10" ColumnSpacing="10">
+            <Button Grid.Row="0" Grid.Column="0" Text="1" Command="{Binding DigitCommand}" CommandParameter="1" />
+            <Button Grid.Row="0" Grid.Column="1" Text="2" Command="{Binding DigitCommand}" CommandParameter="2" />
+            <Button Grid.Row="0" Grid.Column="2" Text="3" Command="{Binding DigitCommand}" CommandParameter="3" />
+            <Button Grid.Row="1" Grid.Column="0" Text="4" Command="{Binding DigitCommand}" CommandParameter="4" />
+            <Button Grid.Row="1" Grid.Column="1" Text="5" Command="{Binding DigitCommand}" CommandParameter="5" />
+            <Button Grid.Row="1" Grid.Column="2" Text="6" Command="{Binding DigitCommand}" CommandParameter="6" />
+            <Button Grid.Row="2" Grid.Column="0" Text="7" Command="{Binding DigitCommand}" CommandParameter="7" />
+            <Button Grid.Row="2" Grid.Column="1" Text="8" Command="{Binding DigitCommand}" CommandParameter="8" />
+            <Button Grid.Row="2" Grid.Column="2" Text="9" Command="{Binding DigitCommand}" CommandParameter="9" />
+            <Button Grid.Row="3" Grid.Column="1" Text="0" Command="{Binding DigitCommand}" CommandParameter="0" />
+            <Button Grid.Row="3" Grid.Column="2" Text="⌫" Command="{Binding BackspaceCommand}"
+                    BackgroundColor="Gray" />
+        </Grid>
+
+        <Button Grid.Row="4" Text="{loc:Translate Cancel}" Command="{Binding CancelCommand}"
+                IsVisible="{Binding CanCancel}" BackgroundColor="Transparent"
+                TextColor="{AppThemeBinding Light=Black, Dark=White}" />
+    </Grid>
+</ContentPage>

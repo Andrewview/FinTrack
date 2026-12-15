@@ -1,0 +1,384 @@
+<?xml version="1.0" encoding="utf-8"?>
+<root>
+  <resheader name="resmimetype">
+    <value>text/microsoft-resx</value>
+  </resheader>
+  <resheader name="version">
+    <value>2.0</value>
+  </resheader>
+  <resheader name="reader">
+    <value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <resheader name="writer">
+    <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <data name="TabHome" xml:space="preserve">
+    <value>Home</value>
+  </data>
+  <data name="TabStats" xml:space="preserve">
+    <value>Statistics</value>
+  </data>
+  <data name="TabBudgets" xml:space="preserve">
+    <value>Budgets</value>
+  </data>
+  <data name="TabSettings" xml:space="preserve">
+    <value>Settings</value>
+  </data>
+  <data name="Delete" xml:space="preserve">
+    <value>Delete</value>
+  </data>
+  <data name="Cancel" xml:space="preserve">
+    <value>Cancel</value>
+  </data>
+  <data name="Save" xml:space="preserve">
+    <value>Save</value>
+  </data>
+  <data name="Ok" xml:space="preserve">
+    <value>OK</value>
+  </data>
+  <data name="Error" xml:space="preserve">
+    <value>Error</value>
+  </data>
+  <data name="Total" xml:space="preserve">
+    <value>Total</value>
+  </data>
+  <data name="Income" xml:space="preserve">
+    <value>Income</value>
+  </data>
+  <data name="Expenses" xml:space="preserve">
+    <value>Expenses</value>
+  </data>
+  <data name="TypeExpense" xml:space="preserve">
+    <value>Expense</value>
+  </data>
+  <data name="TypeIncome" xml:space="preserve">
+    <value>Income</value>
+  </data>
+  <data name="Type" xml:space="preserve">
+    <value>Type</value>
+  </data>
+  <data name="Amount" xml:space="preserve">
+    <value>Amount</value>
+  </data>
+  <data name="Category" xml:space="preserve">
+    <value>Category</value>
+  </data>
+  <data name="Account" xml:space="preserve">
+    <value>Account</value>
+  </data>
+  <data name="Date" xml:space="preserve">
+    <value>Date</value>
+  </data>
+  <data name="Note" xml:space="preserve">
+    <value>Note</value>
+  </data>
+  <data name="Name" xml:space="preserve">
+    <value>Name</value>
+  </data>
+  <data name="TotalBalance" xml:space="preserve">
+    <value>Total balance</value>
+  </data>
+  <data name="DeleteTransactionTitle" xml:space="preserve">
+    <value>Delete transaction?</value>
+  </data>
+  <data name="NewTransaction" xml:space="preserve">
+    <value>New transaction</value>
+  </data>
+  <data name="EditTransaction" xml:space="preserve">
+    <value>Editing</value>
+  </data>
+  <data name="Optional" xml:space="preserve">
+    <value>Optional</value>
+  </data>
+  <data name="ChooseCategory" xml:space="preserve">
+    <value>Choose a category</value>
+  </data>
+  <data name="ChooseAccount" xml:space="preserve">
+    <value>Choose an account</value>
+  </data>
+  <data name="ErrAmount" xml:space="preserve">
+    <value>Enter a valid amount greater than zero.</value>
+  </data>
+  <data name="ErrCategoryAccount" xml:space="preserve">
+    <value>Choose a category and an account.</value>
+  </data>
+  <data name="BudgetExceededTitle" xml:space="preserve">
+    <value>Budget exceeded</value>
+  </data>
+  <data name="BudgetExceededMsg" xml:space="preserve">
+    <value>Category “{0}”: spent {1:N0} of a {2:N0} limit.</value>
+  </data>
+  <data name="BudgetWarningTitle" xml:space="preserve">
+    <value>Budget almost used up</value>
+  </data>
+  <data name="BudgetWarningMsg" xml:space="preserve">
+    <value>Category “{0}”: {1:P0} of the limit used ({2:N0} of {3:N0}).</value>
+  </data>
+  <data name="NoData" xml:space="preserve">
+    <value>No data for this month</value>
+  </data>
+  <data name="ByCategory" xml:space="preserve">
+    <value>By category</value>
+  </data>
+  <data name="Last6" xml:space="preserve">
+    <value>Last 6 months</value>
+  </data>
+  <data name="DailyOverview" xml:space="preserve">
+    <value>Daily overview</value>
+  </data>
+  <data name="BudgetsHint" xml:space="preserve">
+    <value>Tap a category to set a monthly limit</value>
+  </data>
+  <data name="SetLimitTitle" xml:space="preserve">
+    <value>Monthly limit</value>
+  </data>
+  <data name="SetLimitMsg" xml:space="preserve">
+    <value>Category “{0}”. Limit in {1}. Leave empty to remove the limit.</value>
+  </data>
+  <data name="NoLimit" xml:space="preserve">
+    <value>No limit set</value>
+  </data>
+  <data name="Appearance" xml:space="preserve">
+    <value>Appearance</value>
+  </data>
+  <data name="ThemeLabel" xml:space="preserve">
+    <value>Theme</value>
+  </data>
+  <data name="ThemeSystem" xml:space="preserve">
+    <value>System</value>
+  </data>
+  <data name="ThemeLight" xml:space="preserve">
+    <value>Light</value>
+  </data>
+  <data name="ThemeDark" xml:space="preserve">
+    <value>Dark</value>
+  </data>
+  <data name="LanguageLabel" xml:space="preserve">
+    <value>Language</value>
+  </data>
+  <data name="Data" xml:space="preserve">
+    <value>Data</value>
+  </data>
+  <data name="ManageCategories" xml:space="preserve">
+    <value>Categories</value>
+  </data>
+  <data name="ManageAccounts" xml:space="preserve">
+    <value>Accounts</value>
+  </data>
+  <data name="ExportCsv" xml:space="preserve">
+    <value>Export to CSV</value>
+  </data>
+  <data name="ExportTitle" xml:space="preserve">
+    <value>Export transactions</value>
+  </data>
+  <data name="ExportFailed" xml:space="preserve">
+    <value>Export failed: {0}</value>
+  </data>
+  <data name="NewCategory" xml:space="preserve">
+    <value>New category</value>
+  </data>
+  <data name="EditCategory" xml:space="preserve">
+    <value>Edit category</value>
+  </data>
+  <data name="Icon" xml:space="preserve">
+    <value>Icon</value>
+  </data>
+  <data name="Color" xml:space="preserve">
+    <value>Color</value>
+  </data>
+  <data name="ErrName" xml:space="preserve">
+    <value>Enter a name.</value>
+  </data>
+  <data name="CategoryInUse" xml:space="preserve">
+    <value>This category is used by transactions and can't be deleted.</value>
+  </data>
+  <data name="DeleteCategoryTitle" xml:space="preserve">
+    <value>Delete category?</value>
+  </data>
+  <data name="NewAccount" xml:space="preserve">
+    <value>New account</value>
+  </data>
+  <data name="EditAccount" xml:space="preserve">
+    <value>Edit account</value>
+  </data>
+  <data name="InitialBalance" xml:space="preserve">
+    <value>Initial balance</value>
+  </data>
+  <data name="Currency" xml:space="preserve">
+    <value>Currency</value>
+  </data>
+  <data name="ErrBalance" xml:space="preserve">
+    <value>Enter a valid balance.</value>
+  </data>
+  <data name="AccountInUse" xml:space="preserve">
+    <value>This account has transactions and can't be deleted.</value>
+  </data>
+  <data name="LastAccount" xml:space="preserve">
+    <value>At least one account must remain.</value>
+  </data>
+  <data name="DeleteAccountTitle" xml:space="preserve">
+    <value>Delete account?</value>
+  </data>
+  <data name="EmptyTransactionsTitle" xml:space="preserve">
+    <value>Nothing here yet</value>
+  </data>
+  <data name="EmptyTransactionsHint" xml:space="preserve">
+    <value>Add your first expense or income and it will show up in this list.</value>
+  </data>
+  <data name="EmptyAddFirst" xml:space="preserve">
+    <value>Add transaction</value>
+  </data>
+  <data name="EmptyNoResultsTitle" xml:space="preserve">
+    <value>Nothing found</value>
+  </data>
+  <data name="EmptyNoResultsHint" xml:space="preserve">
+    <value>Try changing your search or filters.</value>
+  </data>
+  <data name="EmptyStatsHint" xml:space="preserve">
+    <value>Add expenses or income for this month to see a breakdown by category.</value>
+  </data>
+  <data name="EmptyBudgetsTitle" xml:space="preserve">
+    <value>No expense categories</value>
+  </data>
+  <data name="EmptyBudgetsHint" xml:space="preserve">
+    <value>Create expense categories in Settings to set limits for them.</value>
+  </data>
+  <data name="EmptyCategoriesTitle" xml:space="preserve">
+    <value>No categories yet</value>
+  </data>
+  <data name="EmptyCategoriesHint" xml:space="preserve">
+    <value>Tap “＋” to create the first one.</value>
+  </data>
+  <data name="CurrencyLocked" xml:space="preserve">
+    <value>The currency can't be changed while the account has transactions.</value>
+  </data>
+  <data name="SearchPlaceholder" xml:space="preserve">
+    <value>Search by note, category, account</value>
+  </data>
+  <data name="Filters" xml:space="preserve">
+    <value>Filters</value>
+  </data>
+  <data name="AllCategories" xml:space="preserve">
+    <value>All categories</value>
+  </data>
+  <data name="AllAccounts" xml:space="preserve">
+    <value>All accounts</value>
+  </data>
+  <data name="AmountFrom" xml:space="preserve">
+    <value>Amount from</value>
+  </data>
+  <data name="AmountTo" xml:space="preserve">
+    <value>to</value>
+  </data>
+  <data name="AllTime" xml:space="preserve">
+    <value>All time</value>
+  </data>
+  <data name="ResetFilters" xml:space="preserve">
+    <value>Reset filters</value>
+  </data>
+  <data name="FoundCount" xml:space="preserve">
+    <value>Found: {0}</value>
+  </data>
+  <data name="TypeTransfer" xml:space="preserve">
+    <value>Transfer</value>
+  </data>
+  <data name="NewTransfer" xml:space="preserve">
+    <value>New transfer</value>
+  </data>
+  <data name="EditTransfer" xml:space="preserve">
+    <value>Edit transfer</value>
+  </data>
+  <data name="FromAccount" xml:space="preserve">
+    <value>From account</value>
+  </data>
+  <data name="ToAccount" xml:space="preserve">
+    <value>To account</value>
+  </data>
+  <data name="AmountSent" xml:space="preserve">
+    <value>Amount sent</value>
+  </data>
+  <data name="AmountReceived" xml:space="preserve">
+    <value>Amount received</value>
+  </data>
+  <data name="ErrTransferAccounts" xml:space="preserve">
+    <value>Choose two different accounts.</value>
+  </data>
+  <data name="NeedTwoAccounts" xml:space="preserve">
+    <value>You need at least two accounts to make a transfer.</value>
+  </data>
+  <data name="DeleteTransferTitle" xml:space="preserve">
+    <value>Delete transfer?</value>
+  </data>
+  <data name="ManageCurrencies" xml:space="preserve">
+    <value>Currencies &amp; rates</value>
+  </data>
+  <data name="BaseCurrency" xml:space="preserve">
+    <value>Base currency</value>
+  </data>
+  <data name="BaseBadge" xml:space="preserve">
+    <value>base</value>
+  </data>
+  <data name="NoRate" xml:space="preserve">
+    <value>Rate not set — treated as 1</value>
+  </data>
+  <data name="ChooseBaseCurrency" xml:space="preserve">
+    <value>Choose the base currency</value>
+  </data>
+  <data name="OtherCurrency" xml:space="preserve">
+    <value>Other…</value>
+  </data>
+  <data name="EnterCurrencyCode" xml:space="preserve">
+    <value>Currency code (e.g. USD)</value>
+  </data>
+  <data name="RateTitle" xml:space="preserve">
+    <value>{0} rate</value>
+  </data>
+  <data name="RateMsg" xml:space="preserve">
+    <value>1 {0} = ? {1}</value>
+  </data>
+  <data name="RatesReset" xml:space="preserve">
+    <value>Rates were reset because the new base currency had no rate. Please enter them again.</value>
+  </data>
+  <data name="FetchRates" xml:space="preserve">
+    <value>Update rates from NBU</value>
+  </data>
+  <data name="RatesUpdated" xml:space="preserve">
+    <value>Rates updated: {0}</value>
+  </data>
+  <data name="RatesFetchFailed" xml:space="preserve">
+    <value>Couldn't download the rates: {0}</value>
+  </data>
+  <data name="RatesHint" xml:space="preserve">
+    <value>Amounts in other currencies are converted to the base currency at these rates. Tap a currency to change its rate.</value>
+  </data>
+  <data name="Security" xml:space="preserve">
+    <value>Security</value>
+  </data>
+  <data name="PinEnable" xml:space="preserve">
+    <value>Enable PIN code</value>
+  </data>
+  <data name="PinChange" xml:space="preserve">
+    <value>Change PIN code</value>
+  </data>
+  <data name="PinDisable" xml:space="preserve">
+    <value>Disable PIN code</value>
+  </data>
+  <data name="PinEnter" xml:space="preserve">
+    <value>Enter your PIN code</value>
+  </data>
+  <data name="PinNew" xml:space="preserve">
+    <value>Create a PIN code (4 digits)</value>
+  </data>
+  <data name="PinConfirm" xml:space="preserve">
+    <value>Repeat the PIN code</value>
+  </data>
+  <data name="PinWrong" xml:space="preserve">
+    <value>Wrong PIN code</value>
+  </data>
+  <data name="PinMismatch" xml:space="preserve">
+    <value>The PIN codes don't match</value>
+  </data>
+  <data name="PinLocked" xml:space="preserve">
+    <value>Too many attempts. Try again in {0} s</value>
+  </data>
+</root>

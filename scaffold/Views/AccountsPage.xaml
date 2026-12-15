@@ -1,0 +1,66 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<ContentPage xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
+             xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+             xmlns:beh="clr-namespace:FinTrack.Behaviors"
+             xmlns:controls="clr-namespace:FinTrack.Views.Controls"
+             xmlns:loc="clr-namespace:FinTrack.Localization"
+             xmlns:helpers="clr-namespace:FinTrack.Helpers"
+             xmlns:vm="clr-namespace:FinTrack.ViewModels"
+             xmlns:models="clr-namespace:FinTrack.Models"
+             x:Class="FinTrack.Views.AccountsPage"
+             x:DataType="vm:AccountsViewModel"
+             Title="{loc:Translate ManageAccounts}">
+
+    <Grid Padding="16">
+        <CollectionView ItemsSource="{Binding Items}" SelectionMode="None">
+            <CollectionView.ItemTemplate>
+                <DataTemplate x:DataType="models:AccountBalance">
+                    <SwipeView>
+                        <SwipeView.RightItems>
+                            <SwipeItems>
+                                <SwipeItem Text="{loc:Translate Delete}" BackgroundColor="#D32F2F"
+                                           Command="{Binding Source={RelativeSource AncestorType={x:Type vm:AccountsViewModel}}, Path=DeleteCommand}"
+                                           CommandParameter="{Binding .}" />
+                            </SwipeItems>
+                        </SwipeView.RightItems>
+
+                        <Grid ColumnDefinitions="Auto,*,Auto" ColumnSpacing="12" Padding="4,12"
+                              BackgroundColor="{AppThemeBinding Light=White, Dark=#1E1E1E}">
+                            <Grid.Behaviors>
+                                <beh:FadeInBehavior />
+                            </Grid.Behaviors>
+                            <Grid.GestureRecognizers>
+                                <TapGestureRecognizer
+                                    Command="{Binding Source={RelativeSource AncestorType={x:Type vm:AccountsViewModel}}, Path=EditCommand}"
+                                    CommandParameter="{Binding .}" />
+                            </Grid.GestureRecognizers>
+
+                            <Border Grid.Column="0" WidthRequest="44" HeightRequest="44" StrokeThickness="0"
+                                    VerticalOptions="Center"
+                                    BackgroundColor="{AppThemeBinding Light=#F3F0FF, Dark=#2A2640}">
+                                <Border.StrokeShape>
+                                    <RoundRectangle CornerRadius="22" />
+                                </Border.StrokeShape>
+                                <Label Text="{Binding Icon}" FontSize="22"
+                                       HorizontalOptions="Center" VerticalOptions="Center" />
+                            </Border>
+                            <Label Grid.Column="1" Text="{Binding Name}" FontSize="16" VerticalOptions="Center" />
+                            <Label Grid.Column="2" Text="{Binding BalanceText}" FontSize="16"
+                                   FontAttributes="Bold" VerticalOptions="Center" />
+                        </Grid>
+                    </SwipeView>
+                </DataTemplate>
+            </CollectionView.ItemTemplate>
+        </CollectionView>
+
+        <Button Text="{x:Static helpers:Icons.Add}" FontFamily="MaterialIcons" FontSize="30"
+                WidthRequest="60" HeightRequest="60" CornerRadius="30" Padding="0"
+                HorizontalOptions="End" VerticalOptions="End"
+                BackgroundColor="#512BD4" TextColor="White"
+                Command="{Binding AddCommand}">
+        <Button.Behaviors>
+            <beh:PressScaleBehavior />
+        </Button.Behaviors>
+        </Button>
+    </Grid>
+</ContentPage>
